@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.streamlit/
+*.xlsx
+*.pdf
+.DS_Store
